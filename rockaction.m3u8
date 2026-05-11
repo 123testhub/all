@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-ALLOW-CACHE:YES
+
+#EXT-X-STREAM-INF:BANDWIDTH=2800000,NAME="rockaction"
+http://ultratv.one:2095/live/hCPtsREFtA/Xj25tg0ZXi/115628.m3u8
+http://ultratv.one:2095/live/hCPtsREFtA/Xj25tg0ZXi/115629.m3u8
+http://ultratv.one:2095/live/hCPtsREFtA/Xj25tg0ZXi/562995.m3u8
+http://ultratv.one:2095/live/hCPtsREFtA/Xj25tg0ZXi/562996.m3u8
+http://ultratv.one:2095/live/hCPtsREFtA/Xj25tg0ZXi/562997.m3u8
